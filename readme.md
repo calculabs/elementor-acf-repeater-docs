@@ -8,11 +8,11 @@ The plugin turns each selected row into an Elementor loop item. You design the t
 
 Dynamic ACF Repeater for Elementor is an independent third-party plugin by WP Luna. It is not affiliated with or endorsed by Elementor.
 
-**Current version: 2.4.5**
+**Current version: 2.4.9**
 
-## What 2.3 and 2.4 add
+## What 2.3 through 2.4.9 add
 
-Version 2.3 added opt-in row discovery controls. Version 2.4 adds an editor-only Context Inspector that explains the active row pipeline without changing the Loop Item or frontend:
+Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-only Context Inspector that explains the active row pipeline without changing the Loop Item or frontend. Version 2.4.9 lets a mapped Repeater or Flexible Content row render only its own Relationship or Post Object selections:
 
 - Search selected scalar row fields before pagination. **Pro**
 - Sort by configured text, number, or date fields with stable missing-value behavior. **Pro**
@@ -20,6 +20,8 @@ Version 2.3 added opt-in row discovery controls. Version 2.4 adds an editor-only
 - Keep optional URL state isolated per Loop Grid or Loop Carousel. **Pro**
 - Inspect the field provider, resolved object, row source, row count, and representative-row metadata inside Elementor. **Free and Pro**
 - Inspect stable paths, layout mappings, Relationship counts, row-query state, filters, pagination, and refresh security. **Pro**
+- Place a normal posts Loop Grid or Loop Carousel inside a mapped row and keep its Relationship/Post Object results scoped to that active row. **Pro**
+- Preserve each row's selected post order and treat an empty row as intentionally empty. **Pro**
 - Keep every new feature disabled by default and add no inspector markup to the canvas or frontend.
 
 See [Row Search and Sorting](/row-search-sorting) and [Context Inspector](/context-inspector) for the new workflows. [Nested Repeaters](/nested-repeaters), [Flexible Content](/flexible-content), [Relationship Queries](/relationship-queries), and [Taxonomy Filters](/taxonomy-filters) remain fully supported.
@@ -37,6 +39,7 @@ See [Row Search and Sorting](/row-search-sorting) and [Context Inspector](/conte
 | Nested Repeater row sources |  | ✓ |
 | Flexible Content layout-to-template mapping |  | ✓ |
 | Relationship and Post Object query sources |  | ✓ |
+| Row-scoped Relationship/Post Object queries inside mapped rows |  | ✓ |
 | Taxonomy filters |  | ✓ |
 | Row search, sorting, number/date ranges, and layout filtering |  | ✓ |
 | Expanded Context Inspector pipeline details |  | ✓ |

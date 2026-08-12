@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.838157159349">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839869277259">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,12 +44,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="resources/css/retype.css?v=4.6.0.838157159349" rel="stylesheet">
+    <link href="resources/css/retype.css?v=4.6.0.839869277259" rel="stylesheet">
 
-    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="resources/js/search.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/search.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -193,9 +193,9 @@
 <p>Build Elementor Loop Grids and Loop Carousels from rows stored in Secure Custom Fields (SCF) or Advanced Custom Fields Pro (ACF Pro).</p>
 <p>The plugin turns each selected row into an Elementor loop item. You design the template; the plugin supplies the row context and dynamic data. It does not impose a card design or generate extra content inside your template.</p>
 <p>Dynamic ACF Repeater for Elementor is an independent third-party plugin by WP Luna. It is not affiliated with or endorsed by Elementor.</p>
-<p><strong>Current version: 2.4.5</strong></p>
-<h2 id="what-23-and-24-add">What 2.3 and 2.4 add</h2>
-<p>Version 2.3 added opt-in row discovery controls. Version 2.4 adds an editor-only Context Inspector that explains the active row pipeline without changing the Loop Item or frontend:</p>
+<p><strong>Current version: 2.4.9</strong></p>
+<h2 id="what-23-through-249-add">What 2.3 through 2.4.9 add</h2>
+<p>Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-only Context Inspector that explains the active row pipeline without changing the Loop Item or frontend. Version 2.4.9 lets a mapped Repeater or Flexible Content row render only its own Relationship or Post Object selections:</p>
 <ul>
 <li>Search selected scalar row fields before pagination. <strong>Pro</strong></li>
 <li>Sort by configured text, number, or date fields with stable missing-value behavior. <strong>Pro</strong></li>
@@ -203,6 +203,8 @@
 <li>Keep optional URL state isolated per Loop Grid or Loop Carousel. <strong>Pro</strong></li>
 <li>Inspect the field provider, resolved object, row source, row count, and representative-row metadata inside Elementor. <strong>Free and Pro</strong></li>
 <li>Inspect stable paths, layout mappings, Relationship counts, row-query state, filters, pagination, and refresh security. <strong>Pro</strong></li>
+<li>Place a normal posts Loop Grid or Loop Carousel inside a mapped row and keep its Relationship/Post Object results scoped to that active row. <strong>Pro</strong></li>
+<li>Preserve each row&#x27;s selected post order and treat an empty row as intentionally empty. <strong>Pro</strong></li>
 <li>Keep every new feature disabled by default and add no inspector markup to the canvas or frontend.</li>
 </ul>
 <p>See <a href="row-search-sorting/">Row Search and Sorting</a> and <a href="context-inspector/">Context Inspector</a> for the new workflows. <a href="nested-repeaters/">Nested Repeaters</a>, <a href="flexible-content/">Flexible Content</a>, <a href="relationship-queries/">Relationship Queries</a>, and <a href="taxonomy-filters/">Taxonomy Filters</a> remain fully supported.</p>
@@ -218,6 +220,7 @@
 | Nested Repeater row sources |  | ✓ |
 | Flexible Content layout-to-template mapping |  | ✓ |
 | Relationship and Post Object query sources |  | ✓ |
+| Row-scoped Relationship/Post Object queries inside mapped rows |  | ✓ |
 | Taxonomy filters |  | ✓ |
 | Row search, sorting, number/date ranges, and layout filtering |  | ✓ |
 | Expanded Context Inspector pipeline details |  | ✓ |
@@ -276,6 +279,11 @@
 </tr>
 <tr>
 <td>Relationship and Post Object query sources</td>
+<td style="text-align: center;"> </td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Row-scoped Relationship/Post Object queries inside mapped rows</td>
 <td style="text-align: center;"> </td>
 <td style="text-align: center;">✓</td>
 </tr>

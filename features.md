@@ -18,6 +18,7 @@ This matrix describes the current 2.4 behavior. A check means the feature is imp
 | Per-layout row schema and editor preview |  | ✓ |
 | Relationship/Post Object query source |  | ✓ |
 | Deep Relationship/Post Object paths through structural fields |  | ✓ |
+| Row-scoped Relationship/Post Object query inside an active mapped row |  | ✓ |
 
 ## Editor diagnostics
 

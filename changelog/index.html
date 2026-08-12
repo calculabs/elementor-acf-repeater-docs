@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.838157159349">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839869277259">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,12 +38,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.838157159349" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.839869277259" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -181,6 +181,31 @@
                 <!-- Page content  -->
 <h1 id="changelog">Changelog</h1>
 <p>This documentation tracks released plugin behavior. Versions are listed without invented release dates.</p>
+<h2 id="249">2.4.9</h2>
+<ul>
+<li>Scoped nested Loop Grid and Loop Carousel Relationship/Post Object queries to the active Repeater or Flexible Content row that owns the selected field path.</li>
+<li>Preserved every row&#x27;s configured post order, including repeated instances of the same Flexible Content layout.</li>
+<li>Kept an empty active row authoritative so it cannot inherit selections from another row.</li>
+<li>Preserved real related-post context inside virtual row Loop Items and kept later Flexible Content mappings stable through nested rendering.</li>
+<li>Kept top-level and out-of-row Relationship queries on their existing aggregate source-object behavior.</li>
+</ul>
+<h2 id="248">2.4.8</h2>
+<ul>
+<li>Restored the ACF Repeater Text <strong>Before</strong>, <strong>After</strong>, and <strong>Fallback</strong> controls in Elementor&#x27;s actual dynamic-tag registration path.</li>
+<li>Added the ACF Options Page fallback when a Loop Item&#x27;s selected preview post has no rows, while keeping populated preview posts authoritative.</li>
+</ul>
+<h2 id="247">2.4.7</h2>
+<ul>
+<li>Added native <strong>Before</strong>, <strong>After</strong>, and <strong>Fallback</strong> controls to the ACF Repeater Text tag.</li>
+<li>Applied <strong>Before</strong> and <strong>After</strong> only to populated values, treated zero as populated, and returned <strong>Fallback</strong> by itself for empty values.</li>
+<li>Left image, URL, gallery, file, and other structured-value tags unchanged.</li>
+</ul>
+<h2 id="246">2.4.6</h2>
+<ul>
+<li>Fixed ACF Link subfields using the Link URL return format dropping fragment-only links such as <code translate="no" v-pre>#information-we-collect</code>.</li>
+<li>Preserved root-relative URLs while continuing to sanitize scalar URL values through WordPress.</li>
+<li>Left absolute URLs, email links, media fields, relationships, taxonomy links, previews, and frontend row context behavior unchanged.</li>
+</ul>
 <h2 id="245">2.4.5</h2>
 <ul>
 <li>Fixed Automatic context using a Loop Item&#x27;s saved Preview Post on normal frontend requests instead of the actual queried post.</li>

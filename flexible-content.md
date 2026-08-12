@@ -62,3 +62,19 @@ When a layout contains a Repeater, you have two choices:
 - Select the inner Repeater as a [Nested Repeater](/nested-repeaters) source and flatten its child rows into their own Loop Grid.
 
 Choose based on which level should become an Elementor Loop Item.
+
+## Render Relationship posts inside each mapped row
+
+A mapped layout can contain a normal Loop Grid or Loop Carousel that renders the Relationship or Post Object selections belonging to that specific Flexible Content row.
+
+For example, if three `Hero` rows each have a `Related posts` field, every Hero Loop Item can display its own ordered post cards:
+
+1. Add a Loop Grid or Loop Carousel inside the mapped Hero Loop Item.
+2. Select a normal Loop Item designed for the related post type.
+3. In the nested widget's **Query** panel, enable **Use ACF Rows**.
+4. Enable **Query Relationship Posts**.
+5. Choose the layout's field under **Relationship / Post Object Field**.
+
+While the mapped row is rendering, the nested query resolves only that row's selected posts. It preserves their configured order, keeps repeated instances of the same layout isolated, and returns no posts when the active row's field is empty.
+
+Outside an active Repeater or Flexible Content row, the same deep field-path query retains its aggregate source-object behavior. See [Relationship Queries](/relationship-queries) for that distinction and the complete query setup.

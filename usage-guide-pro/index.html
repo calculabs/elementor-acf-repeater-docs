@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.838157159349">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839869277259">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,12 +38,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.838157159349" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.839869277259" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.838157159349" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.839869277259" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -189,6 +189,7 @@
 | Render child rows found inside a nested structure | [Nested Repeater](/nested-repeaters) |
 | Give each Flexible Content layout a different design | [ACF Flexible Content skin](/flexible-content) |
 | Render posts selected by Relationship or Post Object | [Relationship Query](/relationship-queries) |
+| Render each mapped row's own selected posts | [Flexible Content: row-scoped Relationship posts](/flexible-content#render-relationship-posts-inside-each-mapped-row) |
 | Pull rows from a user, term, post, or options object | [Contexts](/contexts) |
 | Add public row search, sorting, ranges, or layout filtering | [Row Search and Sorting](/row-search-sorting) |
 | Inspect the resolved widget pipeline inside Elementor | [Context Inspector](/context-inspector) |">
@@ -218,6 +219,10 @@
 <td><a href="../relationship-queries/">Relationship Query</a></td>
 </tr>
 <tr>
+<td>Render each mapped row&#x27;s own selected posts</td>
+<td><a href="../flexible-content/#render-relationship-posts-inside-each-mapped-row">Flexible Content: row-scoped Relationship posts</a></td>
+</tr>
+<tr>
 <td>Pull rows from a user, term, post, or options object</td>
 <td><a href="../contexts/">Contexts</a></td>
 </tr>
@@ -236,6 +241,7 @@
 <h2 id="configure-the-loop-item-before-the-widget">Configure the Loop Item before the widget</h2>
 <p>Open the Loop Item document settings and choose <strong>ACF Row Schema for Loop</strong>. This gives the editor the correct row schema and prevents unrelated subfields from appearing in dynamic-tag selectors.</p>
 <p>For Flexible Content, create one Loop Item for each layout you intend to map. Each template should use the schema for its own layout.</p>
+<p>If a mapped row should render its own Relationship or Post Object selections, place a second Loop Grid or Loop Carousel inside that mapped Loop Item. The inner widget uses a normal related-post Loop Item plus <strong>Query Relationship Posts</strong>; the outer widget still owns the Flexible Content mapping.</p>
 <h2 id="configure-the-loop-widget">Configure the Loop widget</h2>
 <p>In the Loop Grid or Loop Carousel <strong>Query</strong> panel:</p>
 <ol>
@@ -245,6 +251,7 @@
 <li>If the source is Flexible Content, choose the <strong>ACF Flexible Content</strong> skin and map the layouts.</li>
 <li>Add filters, relationship source settings, or context overrides only when the workflow requires them.</li>
 </ol>
+<p>For a Relationship query nested inside a mapped row, enable <strong>Use ACF Rows</strong> and <strong>Query Relationship Posts</strong> on the inner widget, then choose the row&#x27;s field under <strong>Relationship / Post Object Field</strong>. Do not point that inner widget at a separate Repeater row source.</p>
 <p>If you need search, sorting, number/date ranges, or a Flexible Content layout selector, configure them in <strong>Content → Row Search &amp; Sorting</strong>. The feature is off until <strong>Enable Row Controls</strong> is enabled.</p>
 <h2 id="add-presentation-features-independently">Add presentation features independently</h2>
 <p>Lightbox and taxonomy filtering are optional layers. They do not change the underlying row schema:</p>

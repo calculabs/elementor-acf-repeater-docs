@@ -10,7 +10,7 @@ Dynamic ACF Repeater for Elementor 2.4 declares these minimums:
 - Elementor Pro 3.8+
 - Secure Custom Fields (SCF) or Advanced Custom Fields Pro (ACF Pro)
 
-The 2.4 release declares WordPress compatibility through 7.0. Current LocalWP release validation used WordPress 7.0.2, Elementor 4.1.5, Elementor Pro 4.1.3, and Secure Custom Fields 6.9.1. The compatible Advanced Custom Fields Pro provider path remains supported; the documented ACF Pro 6.3.12 compatibility was established in the earlier 2.2 validation. Test newer stacks on staging before a production update.
+The 2.4.9 release declares WordPress compatibility through 7.0. Current LocalWP release validation used WordPress 7.0.4, Elementor 4.2.2, Elementor Pro 4.2.1, and Secure Custom Fields 6.9.1. The compatible Advanced Custom Fields Pro provider path remains supported; the documented ACF Pro 6.3.12 compatibility was established in the earlier 2.2 validation. Test newer stacks on staging before a production update.
 
 ## Elementor widgets
 
