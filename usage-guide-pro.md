@@ -17,6 +17,7 @@ The source determines which controls and template strategy you need.
 | Render child rows found inside a nested structure | [Nested Repeater](/nested-repeaters) |
 | Give each Flexible Content layout a different design | [ACF Flexible Content skin](/flexible-content) |
 | Render posts selected by Relationship or Post Object | [Relationship Query](/relationship-queries) |
+| Render each mapped row's own selected posts | [Flexible Content: row-scoped Relationship posts](/flexible-content#render-relationship-posts-inside-each-mapped-row) |
 | Pull rows from a user, term, post, or options object | [Contexts](/contexts) |
 | Add public row search, sorting, ranges, or layout filtering | [Row Search and Sorting](/row-search-sorting) |
 | Inspect the resolved widget pipeline inside Elementor | [Context Inspector](/context-inspector) |
@@ -27,6 +28,8 @@ Open the Loop Item document settings and choose **ACF Row Schema for Loop**. Thi
 
 For Flexible Content, create one Loop Item for each layout you intend to map. Each template should use the schema for its own layout.
 
+If a mapped row should render its own Relationship or Post Object selections, place a second Loop Grid or Loop Carousel inside that mapped Loop Item. The inner widget uses a normal related-post Loop Item plus **Query Relationship Posts**; the outer widget still owns the Flexible Content mapping.
+
 ## Configure the Loop widget
 
 In the Loop Grid or Loop Carousel **Query** panel:
@@ -36,6 +39,8 @@ In the Loop Grid or Loop Carousel **Query** panel:
 3. Decide whether **Query Current Post Only** should limit the source to the current context.
 4. If the source is Flexible Content, choose the **ACF Flexible Content** skin and map the layouts.
 5. Add filters, relationship source settings, or context overrides only when the workflow requires them.
+
+For a Relationship query nested inside a mapped row, enable **Use ACF Rows** and **Query Relationship Posts** on the inner widget, then choose the row's field under **Relationship / Post Object Field**. Do not point that inner widget at a separate Repeater row source.
 
 If you need search, sorting, number/date ranges, or a Flexible Content layout selector, configure them in **Content → Row Search & Sorting**. The feature is off until **Enable Row Controls** is enabled.
 

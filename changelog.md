@@ -7,6 +7,31 @@ icon: clock
 
 This documentation tracks released plugin behavior. Versions are listed without invented release dates.
 
+## 2.4.9
+
+- Scoped nested Loop Grid and Loop Carousel Relationship/Post Object queries to the active Repeater or Flexible Content row that owns the selected field path.
+- Preserved every row's configured post order, including repeated instances of the same Flexible Content layout.
+- Kept an empty active row authoritative so it cannot inherit selections from another row.
+- Preserved real related-post context inside virtual row Loop Items and kept later Flexible Content mappings stable through nested rendering.
+- Kept top-level and out-of-row Relationship queries on their existing aggregate source-object behavior.
+
+## 2.4.8
+
+- Restored the ACF Repeater Text **Before**, **After**, and **Fallback** controls in Elementor's actual dynamic-tag registration path.
+- Added the ACF Options Page fallback when a Loop Item's selected preview post has no rows, while keeping populated preview posts authoritative.
+
+## 2.4.7
+
+- Added native **Before**, **After**, and **Fallback** controls to the ACF Repeater Text tag.
+- Applied **Before** and **After** only to populated values, treated zero as populated, and returned **Fallback** by itself for empty values.
+- Left image, URL, gallery, file, and other structured-value tags unchanged.
+
+## 2.4.6
+
+- Fixed ACF Link subfields using the Link URL return format dropping fragment-only links such as `#information-we-collect`.
+- Preserved root-relative URLs while continuing to sanitize scalar URL values through WordPress.
+- Left absolute URLs, email links, media fields, relationships, taxonomy links, previews, and frontend row context behavior unchanged.
+
 ## 2.4.5
 
 - Fixed Automatic context using a Loop Item's saved Preview Post on normal frontend requests instead of the actual queried post.
