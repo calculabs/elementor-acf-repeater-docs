@@ -18,6 +18,7 @@ The source determines which controls and template strategy you need.
 | Give each Flexible Content layout a different design | [ACF Flexible Content skin](/flexible-content) |
 | Render posts selected by Relationship or Post Object | [Relationship Query](/relationship-queries) |
 | Render each mapped row's own selected posts | [Flexible Content: row-scoped Relationship posts](/flexible-content#render-relationship-posts-inside-each-mapped-row) |
+| Present Repeater or mapped Flexible Content FAQ rows as one Accordion | [Accordion Rows](/accordion-rows) |
 | Pull rows from a user, term, post, or options object | [Contexts](/contexts) |
 | Add public row search, sorting, ranges, or layout filtering | [Row Search and Sorting](/row-search-sorting) |
 | Inspect the resolved widget pipeline inside Elementor | [Context Inspector](/context-inspector) |
@@ -44,6 +45,8 @@ For a Relationship query nested inside a mapped row, enable **Use ACF Rows** and
 
 If you need search, sorting, number/date ranges, or a Flexible Content layout selector, configure them in **Content → Row Search & Sorting**. The feature is off until **Enable Row Controls** is enabled.
 
+If the Loop Item is built around Elementor's Accordion widget, use a one-column Loop Grid and enable **Content → Accordion Rows → Treat rows as one accordion**. For Flexible Content, map only the layouts that should participate to an accordion Loop Item; normal layouts can remain between them. See [Accordion Rows](/accordion-rows) for the complete setup.
+
 ## Add presentation features independently
 
 Lightbox and taxonomy filtering are optional layers. They do not change the underlying row schema:
@@ -51,6 +54,7 @@ Lightbox and taxonomy filtering are optional layers. They do not change the unde
 - [Lightbox](/lightbox) clones a rendered Loop Item into an overlay.
 - [Taxonomy Filters](/taxonomy-filters) limit visible rows by taxonomy.
 - [Loop Carousel](/loop-carousel) uses Elementor's carousel rendering with repeater rows.
+- [Accordion Rows](/accordion-rows) coordinates Accordion widgets across a one-column Loop Grid.
 
 ## Build for the correct context
 
@@ -66,6 +70,7 @@ Test at least:
 - Desktop, tablet, and mobile behavior.
 - Multiple widgets on the same page if used.
 - Filter deep links, lightbox controls, and carousel navigation if enabled.
+- Initial open state, cross-row closing, and Arrow/Home/End navigation if Accordion Rows is enabled.
 - A logged-out session, because stale editor authentication can hide REST or context problems.
 
 During setup, the optional [Context Inspector](/context-inspector) can verify the source and context without exposing row values or adding frontend output. Turn it off again when you no longer need the sidebar report.

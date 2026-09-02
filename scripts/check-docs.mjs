@@ -93,9 +93,13 @@ const staleClaims = [
   ['ACF Repeater Relationship dynamic tag', 'nonexistent dynamic tag claim'],
   ['without pagination', 'incorrect Relationship pagination claim'],
   ['Current version: 2.2.0', 'stale current documentation version'],
+  ['Current version: 2.4.9', 'stale current documentation version'],
   ['current 2.2 behavior', 'stale feature matrix version'],
+  ['current 2.4 behavior', 'stale feature matrix version'],
   ['Tested with the 2.2 release', 'stale installation matrix version'],
   ['2.2 declares these minimums', 'stale compatibility version'],
+  ['2.4 declares these minimums', 'stale compatibility version'],
+  ['The 2.4.9 release declares WordPress compatibility', 'stale compatibility version'],
 ];
 
 for (const file of markdownFiles) {

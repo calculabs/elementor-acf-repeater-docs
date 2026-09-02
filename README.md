@@ -13,11 +13,11 @@ The plugin turns each selected row into an Elementor loop item. You design the t
 
 Dynamic ACF Repeater for Elementor is an independent third-party plugin by WP Luna. It is not affiliated with or endorsed by Elementor.
 
-**Current version: 2.4.9**
+**Current version: 2.6.0**
 
-## What 2.3 through 2.4.9 add
+## What 2.3 through 2.6 add
 
-Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-only Context Inspector that explains the active row pipeline without changing the Loop Item or frontend. Version 2.4.9 lets a mapped Repeater or Flexible Content row render only its own Relationship or Post Object selections:
+Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-only Context Inspector and row-scoped Relationship/Post Object queries. Version 2.5 added row-scoped nested Repeater loops. Version 2.6 can coordinate the Elementor Accordion rendered by every Repeater or Flexible Content row as one accessible list:
 
 - Search selected scalar row fields before pagination. **Pro**
 - Sort by configured text, number, or date fields with stable missing-value behavior. **Pro**
@@ -27,9 +27,11 @@ Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-onl
 - Inspect stable paths, layout mappings, Relationship counts, row-query state, filters, pagination, and refresh security. **Pro**
 - Place a normal posts Loop Grid or Loop Carousel inside a mapped row and keep its Relationship/Post Object results scoped to that active row. **Pro**
 - Preserve each row's selected post order and treat an empty row as intentionally empty. **Pro**
+- Place a nested Repeater Loop Grid or Loop Carousel inside a parent row and keep its child rows scoped to that parent. **Pro**
+- Group Accordion widgets across Repeater or mapped Flexible Content rows with unique IDs, one initial open item, cross-row keyboard navigation, and one FAQ schema block. **Pro**
 - Keep every new feature disabled by default and add no inspector markup to the canvas or frontend.
 
-See [Row Search and Sorting](/row-search-sorting) and [Context Inspector](/context-inspector) for the new workflows. [Nested Repeaters](/nested-repeaters), [Flexible Content](/flexible-content), [Relationship Queries](/relationship-queries), and [Taxonomy Filters](/taxonomy-filters) remain fully supported.
+See [Accordion Rows](/accordion-rows), [Row Search and Sorting](/row-search-sorting), and [Context Inspector](/context-inspector) for the complete workflows. [Nested Repeaters](/nested-repeaters), [Flexible Content](/flexible-content), [Relationship Queries](/relationship-queries), and [Taxonomy Filters](/taxonomy-filters) remain fully supported.
 
 ## Free and Pro at a glance
 
@@ -42,11 +44,13 @@ See [Row Search and Sorting](/row-search-sorting) and [Context Inspector](/conte
 | Multiple repeater-powered loop widgets on one page |  | ✓ |
 | Loop Carousel support |  | ✓ |
 | Nested Repeater row sources |  | ✓ |
+| Row-scoped nested Repeater loops inside parent rows |  | ✓ |
 | Flexible Content layout-to-template mapping |  | ✓ |
 | Relationship and Post Object query sources |  | ✓ |
 | Row-scoped Relationship/Post Object queries inside mapped rows |  | ✓ |
 | Taxonomy filters |  | ✓ |
 | Row search, sorting, number/date ranges, and layout filtering |  | ✓ |
+| Repeater/Flexible Content rows grouped as one Accordion |  | ✓ |
 | Expanded Context Inspector pipeline details |  | ✓ |
 | Lightbox with optional previous/next navigation |  | ✓ |
 | Extended dynamic tags and field types |  | ✓ |
@@ -59,7 +63,7 @@ The detailed, code-aligned comparison is in [Features](/features).
 1. Review [Installation and Requirements](/installation).
 2. Follow the [Getting Started](/getting-started) quick start.
 3. Use the [Top-level Repeater Guide](/usage-guide) for the complete basic workflow.
-4. Continue with the [Pro Guide](/usage-guide-pro) for nested rows, Flexible Content, relationships, filters, lightbox, and other Pro features.
+4. Continue with the [Pro Guide](/usage-guide-pro) for Accordion Rows, nested rows, Flexible Content, relationships, filters, lightbox, and other Pro features.
 
 ## Compatibility boundary
 
