@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839870361328">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,12 +44,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.839870361328" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -84,6 +84,9 @@
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
@@ -151,6 +154,9 @@
                                 </li>
                                 <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
                                 </li>
                                 <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
@@ -243,6 +249,16 @@
 <li>Select the inner Repeater as a <a href="../nested-repeaters/">Nested Repeater</a> source and flatten its child rows into their own Loop Grid.</li>
 </ul>
 <p>Choose based on which level should become an Elementor Loop Item.</p>
+<h2 id="group-selected-layouts-as-one-accordion">Group selected layouts as one Accordion</h2>
+<p>A Flexible Content source can mix FAQ rows with normal content while its FAQ layouts behave as one Accordion.</p>
+<ol>
+<li>Create a Loop Item around Elementor&#x27;s Accordion widget and select the FAQ layout under <strong>ACF Row Schema for Loop</strong>.</li>
+<li>Bind the Accordion title and content to the layout&#x27;s question and answer subfields.</li>
+<li>Map the FAQ layout to that Loop Item and map other layouts to their normal templates.</li>
+<li>Keep the Loop Grid at one column.</li>
+<li>Enable <strong>Content → Accordion Rows → Treat rows as one accordion</strong>.</li>
+</ol>
+<p>Only layouts that render an Accordion join the group. Notes, calls to action, and other mapped layouts stay in their original positions. The first accordion row starts open even when a different layout precedes it. See <a href="../accordion-rows/#flexible-content-setup">Accordion Rows</a> for the full workflow and validation checklist.</p>
 <h2 id="render-relationship-posts-inside-each-mapped-row">Render Relationship posts inside each mapped row</h2>
 <p>A mapped layout can contain a normal Loop Grid or Loop Carousel that renders the Relationship or Post Object selections belonging to that specific Flexible Content row.</p>
 <p>For example, if three <code translate="no" v-pre>Hero</code> rows each have a <code translate="no" v-pre>Related posts</code> field, every Hero Loop Item can display its own ordered post cards:</p>

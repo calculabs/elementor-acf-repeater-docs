@@ -111,6 +111,22 @@ Do not solve a stale asset problem by adding CSS against obsolete markup.
 - Use **Repeater Lightbox Visibility** to hide or reveal specific elements by context.
 - If carousel items appear duplicated in the lightbox, clear stale assets; current code deduplicates Elementor's cloned slides.
 
+## Accordion Rows do not behave as one list
+
+If every row starts open, opening one row does not close another, or generated IDs repeat:
+
+1. Confirm Dynamic ACF Repeater for Elementor Pro 2.6.0 or newer is active and licensed.
+2. Confirm the parent widget is a **Loop Grid**, not a Loop Carousel.
+3. In **Query**, enable **Use ACF Rows** and select the intended Repeater or Flexible Content source.
+4. In **Content → Accordion Rows**, enable **Treat rows as one accordion**.
+5. Use Elementor's current nested-content Accordion widget, not the legacy Accordion.
+6. For one open item, set the Accordion's **Max Items Expanded** to one. A widget configured for multiple expanded items intentionally keeps multiple rows open.
+7. Clear Elementor-generated files and any page or asset cache after upgrading so the page loads the 2.6.0 script.
+
+Use a one-column Loop Grid. If the items work but appear too far apart, reduce the Loop Grid's **Rows Gap** and remove unintended margin or padding from the Loop Item's outer container. The grouping option does not add vertical spacing.
+
+With Flexible Content, confirm the FAQ layout is mapped to the accordion Loop Item. Layouts mapped to normal Loop Items intentionally remain outside the accordion group.
+
 ## Get support
 
 When reporting a problem, include:

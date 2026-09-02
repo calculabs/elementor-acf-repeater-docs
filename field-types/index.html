@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839870361328">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,12 +38,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.839870361328" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -78,6 +78,9 @@
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
@@ -145,6 +148,9 @@
                                 </li>
                                 <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
+                                </li>
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
                                 </li>
                                 <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
@@ -220,7 +226,7 @@
 <h2 id="pro-tags">Pro tags</h2>
 <retype-table copy-text="| Dynamic tag | Compatible SCF/ACF subfield |
 | --- | --- |
-| ACF Repeater Text | Text, Textarea, Number, Email, Password, WYSIWYG, Select, Checkbox, Radio, True/False, oEmbed, Google Map, Date Picker, Date Time Picker, Time Picker, Color Picker |
+| ACF Repeater Text | Text, Textarea, Number, Email, Password, WYSIWYG, Select, Checkbox, Radio, True/False, oEmbed, Google Map, Date Picker, Date Time Picker, Time Picker, Color Picker, Post Object, Relationship |
 | ACF Repeater File | File |
 | ACF Repeater Gallery | Gallery |
 | ACF Repeater URL | Text, Email, Image, File, Page Link, Post Object, Relationship, Taxonomy, URL, Link |
@@ -239,7 +245,7 @@
 <tbody>
 <tr>
 <td>ACF Repeater Text</td>
-<td>Text, Textarea, Number, Email, Password, WYSIWYG, Select, Checkbox, Radio, True/False, oEmbed, Google Map, Date Picker, Date Time Picker, Time Picker, Color Picker</td>
+<td>Text, Textarea, Number, Email, Password, WYSIWYG, Select, Checkbox, Radio, True/False, oEmbed, Google Map, Date Picker, Date Time Picker, Time Picker, Color Picker, Post Object, Relationship</td>
 </tr>
 <tr>
 <td>ACF Repeater File</td>
@@ -275,8 +281,9 @@
 </retype-table>
 <p>The exact output still needs to match the Elementor control receiving it. For example, use the Gallery tag with a gallery-compatible control and the URL tag with a link-compatible control.</p>
 <h2 id="relationship-post-object-and-taxonomy-fields">Relationship, Post Object, and Taxonomy fields</h2>
-<p>These fields have two distinct uses:</p>
+<p>These fields have three distinct uses:</p>
 <ol>
+<li><strong>As linked text inside a row:</strong> select the Pro <strong>ACF Repeater Text</strong> tag for the post title and <strong>ACF Repeater URL</strong> for its permalink. A Post Object or Relationship subfield using the Post ID return format renders its numeric ID as text; prefer the Post Object return format for a title.</li>
 <li><strong>As a URL value inside a row:</strong> select the Pro <strong>ACF Repeater URL</strong> tag and point it at a compatible subfield.</li>
 <li><strong>As the Loop widget&#x27;s source posts:</strong> use the Pro <strong>Relationship Query</strong> so Elementor renders the selected WordPress posts through a normal Loop Item.</li>
 </ol>

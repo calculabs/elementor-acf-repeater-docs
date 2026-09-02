@@ -63,6 +63,18 @@ When a layout contains a Repeater, you have two choices:
 
 Choose based on which level should become an Elementor Loop Item.
 
+## Group selected layouts as one Accordion
+
+A Flexible Content source can mix FAQ rows with normal content while its FAQ layouts behave as one Accordion.
+
+1. Create a Loop Item around Elementor's Accordion widget and select the FAQ layout under **ACF Row Schema for Loop**.
+2. Bind the Accordion title and content to the layout's question and answer subfields.
+3. Map the FAQ layout to that Loop Item and map other layouts to their normal templates.
+4. Keep the Loop Grid at one column.
+5. Enable **Content → Accordion Rows → Treat rows as one accordion**.
+
+Only layouts that render an Accordion join the group. Notes, calls to action, and other mapped layouts stay in their original positions. The first accordion row starts open even when a different layout precedes it. See [Accordion Rows](/accordion-rows#flexible-content-setup) for the full workflow and validation checklist.
+
 ## Render Relationship posts inside each mapped row
 
 A mapped layout can contain a normal Loop Grid or Loop Carousel that renders the Relationship or Post Object selections belonging to that specific Flexible Content row.

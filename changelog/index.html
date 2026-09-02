@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839870361328">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,12 +38,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.839870361328" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -78,6 +78,9 @@
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
@@ -147,6 +150,9 @@
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
                                 </li>
                                 <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
+                                </li>
+                                <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
                                 </li>
                                 <li class="mr-6">
@@ -181,6 +187,27 @@
                 <!-- Page content  -->
 <h1 id="changelog">Changelog</h1>
 <p>This documentation tracks released plugin behavior. Versions are listed without invented release dates.</p>
+<h2 id="260">2.6.0</h2>
+<h3 id="accordion-rows-pro">Accordion Rows <strong>Pro</strong></h3>
+<ul>
+<li>Added <strong>Treat rows as one accordion</strong> to one-column Loop Grids using Repeater or Flexible Content row sources.</li>
+<li>Made Elementor-generated accordion item IDs and their ARIA references unique to the Loop Grid, source object, and complete row path while leaving custom CSS IDs unchanged.</li>
+<li>Applied the initial open state once across the complete list and coordinated single-open behavior between rows.</li>
+<li>Added Arrow, Home, and End keyboard navigation across participating rows with one roving tab stop.</li>
+<li>Replaced duplicate per-row FAQ schema with one aggregated FAQPage block for the grouped grid when Elementor&#x27;s FAQ Schema option is enabled.</li>
+<li>Kept mapped Flexible Content layouts without an Accordion in their original positions and outside the group.</li>
+<li>Left the option disabled by default and limited it to Loop Grid and Elementor&#x27;s current nested-content Accordion widget.</li>
+</ul>
+<h3 id="dynamic-tags">Dynamic tags</h3>
+<ul>
+<li>Added Post Object and Relationship subfields to the Pro <strong>ACF Repeater Text</strong> selector so a post title and permalink can be driven by the same subfield using the Text and URL tags.</li>
+</ul>
+<h2 id="250">2.5.0</h2>
+<ul>
+<li>Scoped a nested Repeater Loop Grid or Loop Carousel inside a parent Repeater or Flexible Content Loop Item to that active parent row.</li>
+<li>Added <strong>Allow nested Loop widgets</strong> to Loop Item settings so Elementor&#x27;s Loop Grid and Loop Carousel can be used intentionally inside the template.</li>
+<li>Preserved complete row paths, source context, mapped-template state, and empty nested-row behavior through editor previews and frontend rendering.</li>
+</ul>
 <h2 id="249">2.4.9</h2>
 <ul>
 <li>Scoped nested Loop Grid and Loop Carousel Relationship/Post Object queries to the active Repeater or Flexible Content row that owns the selected field path.</li>

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839870361328">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,12 +44,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="resources/css/retype.css?v=4.6.0.839870361328" rel="stylesheet">
+    <link href="resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
 
-    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="resources/js/search.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -84,6 +84,9 @@
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="usage-guide-pro/">Pro Guides</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="accordion-rows/">Accordion Rows</a>
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="context-inspector/">Context Inspector</a>
@@ -153,6 +156,9 @@
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="usage-guide-pro/">Pro Guides</a>
                                 </li>
                                 <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="accordion-rows/">Accordion Rows</a>
+                                </li>
+                                <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="context-inspector/">Context Inspector</a>
                                 </li>
                                 <li class="mr-6">
@@ -193,9 +199,9 @@
 <p>Build Elementor Loop Grids and Loop Carousels from rows stored in Secure Custom Fields (SCF) or Advanced Custom Fields Pro (ACF Pro).</p>
 <p>The plugin turns each selected row into an Elementor loop item. You design the template; the plugin supplies the row context and dynamic data. It does not impose a card design or generate extra content inside your template.</p>
 <p>Dynamic ACF Repeater for Elementor is an independent third-party plugin by WP Luna. It is not affiliated with or endorsed by Elementor.</p>
-<p><strong>Current version: 2.4.9</strong></p>
-<h2 id="what-23-through-249-add">What 2.3 through 2.4.9 add</h2>
-<p>Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-only Context Inspector that explains the active row pipeline without changing the Loop Item or frontend. Version 2.4.9 lets a mapped Repeater or Flexible Content row render only its own Relationship or Post Object selections:</p>
+<p><strong>Current version: 2.6.0</strong></p>
+<h2 id="what-23-through-26-add">What 2.3 through 2.6 add</h2>
+<p>Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-only Context Inspector and row-scoped Relationship/Post Object queries. Version 2.5 added row-scoped nested Repeater loops. Version 2.6 can coordinate the Elementor Accordion rendered by every Repeater or Flexible Content row as one accessible list:</p>
 <ul>
 <li>Search selected scalar row fields before pagination. <strong>Pro</strong></li>
 <li>Sort by configured text, number, or date fields with stable missing-value behavior. <strong>Pro</strong></li>
@@ -205,9 +211,11 @@
 <li>Inspect stable paths, layout mappings, Relationship counts, row-query state, filters, pagination, and refresh security. <strong>Pro</strong></li>
 <li>Place a normal posts Loop Grid or Loop Carousel inside a mapped row and keep its Relationship/Post Object results scoped to that active row. <strong>Pro</strong></li>
 <li>Preserve each row&#x27;s selected post order and treat an empty row as intentionally empty. <strong>Pro</strong></li>
+<li>Place a nested Repeater Loop Grid or Loop Carousel inside a parent row and keep its child rows scoped to that parent. <strong>Pro</strong></li>
+<li>Group Accordion widgets across Repeater or mapped Flexible Content rows with unique IDs, one initial open item, cross-row keyboard navigation, and one FAQ schema block. <strong>Pro</strong></li>
 <li>Keep every new feature disabled by default and add no inspector markup to the canvas or frontend.</li>
 </ul>
-<p>See <a href="row-search-sorting/">Row Search and Sorting</a> and <a href="context-inspector/">Context Inspector</a> for the new workflows. <a href="nested-repeaters/">Nested Repeaters</a>, <a href="flexible-content/">Flexible Content</a>, <a href="relationship-queries/">Relationship Queries</a>, and <a href="taxonomy-filters/">Taxonomy Filters</a> remain fully supported.</p>
+<p>See <a href="accordion-rows/">Accordion Rows</a>, <a href="row-search-sorting/">Row Search and Sorting</a>, and <a href="context-inspector/">Context Inspector</a> for the complete workflows. <a href="nested-repeaters/">Nested Repeaters</a>, <a href="flexible-content/">Flexible Content</a>, <a href="relationship-queries/">Relationship Queries</a>, and <a href="taxonomy-filters/">Taxonomy Filters</a> remain fully supported.</p>
 <h2 id="free-and-pro-at-a-glance">Free and Pro at a glance</h2>
 <retype-table copy-text="| Capability | Free | Pro |
 | --- | :---: | :---: |
@@ -218,11 +226,13 @@
 | Multiple repeater-powered loop widgets on one page |  | ✓ |
 | Loop Carousel support |  | ✓ |
 | Nested Repeater row sources |  | ✓ |
+| Row-scoped nested Repeater loops inside parent rows |  | ✓ |
 | Flexible Content layout-to-template mapping |  | ✓ |
 | Relationship and Post Object query sources |  | ✓ |
 | Row-scoped Relationship/Post Object queries inside mapped rows |  | ✓ |
 | Taxonomy filters |  | ✓ |
 | Row search, sorting, number/date ranges, and layout filtering |  | ✓ |
+| Repeater/Flexible Content rows grouped as one Accordion |  | ✓ |
 | Expanded Context Inspector pipeline details |  | ✓ |
 | Lightbox with optional previous/next navigation |  | ✓ |
 | Extended dynamic tags and field types |  | ✓ |
@@ -273,6 +283,11 @@
 <td style="text-align: center;">✓</td>
 </tr>
 <tr>
+<td>Row-scoped nested Repeater loops inside parent rows</td>
+<td style="text-align: center;"> </td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
 <td>Flexible Content layout-to-template mapping</td>
 <td style="text-align: center;"> </td>
 <td style="text-align: center;">✓</td>
@@ -294,6 +309,11 @@
 </tr>
 <tr>
 <td>Row search, sorting, number/date ranges, and layout filtering</td>
+<td style="text-align: center;"> </td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Repeater/Flexible Content rows grouped as one Accordion</td>
 <td style="text-align: center;"> </td>
 <td style="text-align: center;">✓</td>
 </tr>
@@ -327,7 +347,7 @@
 <li>Review <a href="installation/">Installation and Requirements</a>.</li>
 <li>Follow the <a href="getting-started/">Getting Started</a> quick start.</li>
 <li>Use the <a href="usage-guide/">Top-level Repeater Guide</a> for the complete basic workflow.</li>
-<li>Continue with the <a href="usage-guide-pro/">Pro Guide</a> for nested rows, Flexible Content, relationships, filters, lightbox, and other Pro features.</li>
+<li>Continue with the <a href="usage-guide-pro/">Pro Guide</a> for Accordion Rows, nested rows, Flexible Content, relationships, filters, lightbox, and other Pro features.</li>
 </ol>
 <h2 id="compatibility-boundary">Compatibility boundary</h2>
 <p>Dynamic ACF Repeater for Elementor integrates with Elementor Pro&#x27;s existing classic <strong>Loop Grid</strong> and <strong>Loop Carousel</strong> widgets. Elementor Atomic Elements are not currently supported. See <a href="compatibility/">Compatibility</a> for tested versions and packaging details.</p>

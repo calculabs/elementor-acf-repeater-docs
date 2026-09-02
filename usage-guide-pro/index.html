@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.839870361328">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,12 +38,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.839870361328" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.839870361328" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -78,6 +78,9 @@
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
+                        </li>
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
                         </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
@@ -147,6 +150,9 @@
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../usage-guide-pro/">Pro Guides</a>
                                 </li>
                                 <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../accordion-rows/">Accordion Rows</a>
+                                </li>
+                                <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../context-inspector/">Context Inspector</a>
                                 </li>
                                 <li class="mr-6">
@@ -190,6 +196,7 @@
 | Give each Flexible Content layout a different design | [ACF Flexible Content skin](/flexible-content) |
 | Render posts selected by Relationship or Post Object | [Relationship Query](/relationship-queries) |
 | Render each mapped row's own selected posts | [Flexible Content: row-scoped Relationship posts](/flexible-content#render-relationship-posts-inside-each-mapped-row) |
+| Present Repeater or mapped Flexible Content FAQ rows as one Accordion | [Accordion Rows](/accordion-rows) |
 | Pull rows from a user, term, post, or options object | [Contexts](/contexts) |
 | Add public row search, sorting, ranges, or layout filtering | [Row Search and Sorting](/row-search-sorting) |
 | Inspect the resolved widget pipeline inside Elementor | [Context Inspector](/context-inspector) |">
@@ -223,6 +230,10 @@
 <td><a href="../flexible-content/#render-relationship-posts-inside-each-mapped-row">Flexible Content: row-scoped Relationship posts</a></td>
 </tr>
 <tr>
+<td>Present Repeater or mapped Flexible Content FAQ rows as one Accordion</td>
+<td><a href="../accordion-rows/">Accordion Rows</a></td>
+</tr>
+<tr>
 <td>Pull rows from a user, term, post, or options object</td>
 <td><a href="../contexts/">Contexts</a></td>
 </tr>
@@ -253,12 +264,14 @@
 </ol>
 <p>For a Relationship query nested inside a mapped row, enable <strong>Use ACF Rows</strong> and <strong>Query Relationship Posts</strong> on the inner widget, then choose the row&#x27;s field under <strong>Relationship / Post Object Field</strong>. Do not point that inner widget at a separate Repeater row source.</p>
 <p>If you need search, sorting, number/date ranges, or a Flexible Content layout selector, configure them in <strong>Content → Row Search &amp; Sorting</strong>. The feature is off until <strong>Enable Row Controls</strong> is enabled.</p>
+<p>If the Loop Item is built around Elementor&#x27;s Accordion widget, use a one-column Loop Grid and enable <strong>Content → Accordion Rows → Treat rows as one accordion</strong>. For Flexible Content, map only the layouts that should participate to an accordion Loop Item; normal layouts can remain between them. See <a href="../accordion-rows/">Accordion Rows</a> for the complete setup.</p>
 <h2 id="add-presentation-features-independently">Add presentation features independently</h2>
 <p>Lightbox and taxonomy filtering are optional layers. They do not change the underlying row schema:</p>
 <ul>
 <li><a href="../lightbox/">Lightbox</a> clones a rendered Loop Item into an overlay.</li>
 <li><a href="../taxonomy-filters/">Taxonomy Filters</a> limit visible rows by taxonomy.</li>
 <li><a href="../loop-carousel/">Loop Carousel</a> uses Elementor&#x27;s carousel rendering with repeater rows.</li>
+<li><a href="../accordion-rows/">Accordion Rows</a> coordinates Accordion widgets across a one-column Loop Grid.</li>
 </ul>
 <h2 id="build-for-the-correct-context">Build for the correct context</h2>
 <p>Editor previews and frontend requests do not always resolve the same WordPress object automatically. Use <a href="../contexts/">Contexts</a> when the rows live on an Options Page, user, term, archive object, or explicitly selected post.</p>
@@ -271,6 +284,7 @@
 <li>Desktop, tablet, and mobile behavior.</li>
 <li>Multiple widgets on the same page if used.</li>
 <li>Filter deep links, lightbox controls, and carousel navigation if enabled.</li>
+<li>Initial open state, cross-row closing, and Arrow/Home/End navigation if Accordion Rows is enabled.</li>
 <li>A logged-out session, because stale editor authentication can hide REST or context problems.</li>
 </ul>
 <p>During setup, the optional <a href="../context-inspector/">Context Inspector</a> can verify the source and context without exposing row values or adding frontend output. Turn it off again when you no longer need the sidebar report.</p>
@@ -284,11 +298,11 @@
             
                 <nav id="retype-nextprev" class="print:hidden flex mt-14">
                     <div class="w-1/2">
-                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../pro-features/">
+                        <a class="px-5 py-4 h-full flex items-center break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-l-lg transition-colors duration-150 relative hover:z-5" href="../accordion-rows/">
                             <svg xmlns="http://www.w3.org/2000/svg" class="mr-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19 11H7.41l5.29-5.29a.996.996 0 10-1.41-1.41l-7 7a1 1 0 000 1.42l7 7a1.024 1.024 0 001.42-.01.996.996 0 000-1.41L7.41 13H19c.55 0 1-.45 1-1s-.45-1-1-1z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                             <span>
                                 <span class="block text-xs font-normal text-base-text-muted">Previous</span>
-                                <span class="block mt-1">Pro Features</span>
+                                <span class="block mt-1">Accordion Rows</span>
                             </span>
                         </a>
                     </div>

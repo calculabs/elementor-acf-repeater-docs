@@ -1,6 +1,6 @@
 # Free and Pro Features
 
-This matrix describes the current 2.4 behavior. A check means the feature is implemented by the named edition—not merely that the underlying SCF/ACF field type exists.
+This matrix describes the current 2.6 behavior. A check means the feature is implemented by the named edition—not merely that the underlying SCF/ACF field type exists.
 
 ## Row sources and widgets
 
@@ -14,6 +14,8 @@ This matrix describes the current 2.4 behavior. A check means the feature is imp
 | Loop Carousel |  | ✓ |
 | Nested Repeater paths |  | ✓ |
 | Repeater nested through Group or Flexible Content |  | ✓ |
+| Row-scoped nested Repeater Loop Grid or Loop Carousel inside a parent row |  | ✓ |
+| Opt-in nested Loop widgets in the Loop Item editor |  | ✓ |
 | Flexible Content layout-to-template mapping |  | ✓ |
 | Per-layout row schema and editor preview |  | ✓ |
 | Relationship/Post Object query source |  | ✓ |
@@ -67,6 +69,8 @@ See [Dynamic Tags and Field Types](/field-types) for the exact compatibility mat
 | Number/date minimum and maximum filters |  | ✓ |
 | Flexible Content layout filtering |  | ✓ |
 | Isolated optional row-control URL state |  | ✓ |
+| Repeater/Flexible Content rows grouped as one Elementor Accordion |  | ✓ |
+| Cross-row accordion keyboard navigation and aggregated FAQ schema |  | ✓ |
 | Repeater-aware Elementor display condition |  | ✓ |
 | Repeater values as Elementor Form choices |  | ✓ |
 
@@ -89,5 +93,5 @@ Explicit object IDs can target posts, users, taxonomies, or options using the sy
 
 - Classic Elementor Loop Grid and Loop Carousel widgets are supported.
 - Elementor Atomic Elements are not currently supported.
-- Existing top-level Repeater configurations continue to work in 2.4.
+- Existing top-level Repeater configurations continue to work in 2.6.
 - Pro features require the paid build and an active license where Freemius requires one.

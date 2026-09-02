@@ -2,6 +2,28 @@
 
 This documentation tracks released plugin behavior. Versions are listed without invented release dates.
 
+## 2.6.0
+
+### Accordion Rows **Pro**
+
+- Added **Treat rows as one accordion** to one-column Loop Grids using Repeater or Flexible Content row sources.
+- Made Elementor-generated accordion item IDs and their ARIA references unique to the Loop Grid, source object, and complete row path while leaving custom CSS IDs unchanged.
+- Applied the initial open state once across the complete list and coordinated single-open behavior between rows.
+- Added Arrow, Home, and End keyboard navigation across participating rows with one roving tab stop.
+- Replaced duplicate per-row FAQ schema with one aggregated FAQPage block for the grouped grid when Elementor's FAQ Schema option is enabled.
+- Kept mapped Flexible Content layouts without an Accordion in their original positions and outside the group.
+- Left the option disabled by default and limited it to Loop Grid and Elementor's current nested-content Accordion widget.
+
+### Dynamic tags
+
+- Added Post Object and Relationship subfields to the Pro **ACF Repeater Text** selector so a post title and permalink can be driven by the same subfield using the Text and URL tags.
+
+## 2.5.0
+
+- Scoped a nested Repeater Loop Grid or Loop Carousel inside a parent Repeater or Flexible Content Loop Item to that active parent row.
+- Added **Allow nested Loop widgets** to Loop Item settings so Elementor's Loop Grid and Loop Carousel can be used intentionally inside the template.
+- Preserved complete row paths, source context, mapped-template state, and empty nested-row behavior through editor previews and frontend rendering.
+
 ## 2.4.9
 
 - Scoped nested Loop Grid and Loop Carousel Relationship/Post Object queries to the active Repeater or Flexible Content row that owns the selected field path.

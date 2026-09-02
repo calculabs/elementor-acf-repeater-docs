@@ -16,7 +16,7 @@ In Free, **ACF Repeater Text** intentionally accepts only Text and Textarea. Oth
 
 | Dynamic tag | Compatible SCF/ACF subfield |
 | --- | --- |
-| ACF Repeater Text | Text, Textarea, Number, Email, Password, WYSIWYG, Select, Checkbox, Radio, True/False, oEmbed, Google Map, Date Picker, Date Time Picker, Time Picker, Color Picker |
+| ACF Repeater Text | Text, Textarea, Number, Email, Password, WYSIWYG, Select, Checkbox, Radio, True/False, oEmbed, Google Map, Date Picker, Date Time Picker, Time Picker, Color Picker, Post Object, Relationship |
 | ACF Repeater File | File |
 | ACF Repeater Gallery | Gallery |
 | ACF Repeater URL | Text, Email, Image, File, Page Link, Post Object, Relationship, Taxonomy, URL, Link |
@@ -29,10 +29,11 @@ The exact output still needs to match the Elementor control receiving it. For ex
 
 ## Relationship, Post Object, and Taxonomy fields
 
-These fields have two distinct uses:
+These fields have three distinct uses:
 
-1. **As a URL value inside a row:** select the Pro **ACF Repeater URL** tag and point it at a compatible subfield.
-2. **As the Loop widget's source posts:** use the Pro **Relationship Query** so Elementor renders the selected WordPress posts through a normal Loop Item.
+1. **As linked text inside a row:** select the Pro **ACF Repeater Text** tag for the post title and **ACF Repeater URL** for its permalink. A Post Object or Relationship subfield using the Post ID return format renders its numeric ID as text; prefer the Post Object return format for a title.
+2. **As a URL value inside a row:** select the Pro **ACF Repeater URL** tag and point it at a compatible subfield.
+3. **As the Loop widget's source posts:** use the Pro **Relationship Query** so Elementor renders the selected WordPress posts through a normal Loop Item.
 
 There is no dedicated **ACF Repeater Relationship** dynamic tag. See [Relationship Queries](/relationship-queries) before choosing a workflow.
 

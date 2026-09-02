@@ -24,6 +24,12 @@ Use a Relationship or Post Object field as the source of real WordPress posts. P
 
 ## Presentation and navigation
 
+### Accordion Rows
+
+Build one Loop Item around Elementor's Accordion widget, then enable **Treat rows as one accordion** on a one-column Loop Grid. Repeater rows—and mapped FAQ layouts inside Flexible Content—share one open-state and keyboard sequence, collision-safe IDs, and one FAQ schema block when Elementor's FAQ Schema option is enabled.
+
+[Read the Accordion Rows guide →](/accordion-rows)
+
 ### Multiple loop widgets and Loop Carousel
 
 Run independent repeater-powered Loop Grids or Loop Carousels on the same page. Each widget keeps its own row source and rendering context.
