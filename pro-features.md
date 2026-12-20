@@ -9,6 +9,12 @@ Pro extends the same Loop Item workflow instead of replacing it. Your Elementor 
 
 ## Structured row sources
 
+### Specific Record
+
+Choose a post, page, user or term by name under **Query → Repeater Context → Specific Record**. You can also select the Options page or enter a manual ID.
+
+[Choose a source record →](/contexts#choose-a-specific-record)
+
 ### Nested Repeaters
 
 Select a Repeater reached through another Repeater, Flexible Content layout, or Group. Pro resolves the nested path and flattens the matching child rows into the Loop widget while retaining their source context.
@@ -28,6 +34,12 @@ Use a Relationship or Post Object field as the source of real WordPress posts. P
 [Read the Relationship Query guide →](/relationship-queries)
 
 ## Presentation and navigation
+
+### Tab Rows
+
+Use a one-tab Loop Item and enable **Treat rows as tabs** on the Loop Grid. Each row becomes a keyboard-accessible title and panel.
+
+[Build a materials guide with Tab Rows →](/tab-rows)
 
 ### Accordion Rows
 

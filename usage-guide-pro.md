@@ -18,8 +18,9 @@ The source determines which controls and template strategy you need.
 | Give each Flexible Content layout a different design | [ACF Flexible Content skin](/flexible-content) |
 | Render posts selected by Relationship or Post Object | [Relationship Query](/relationship-queries) |
 | Render each mapped row's own selected posts | [Flexible Content: row-scoped Relationship posts](/flexible-content#render-relationship-posts-inside-each-mapped-row) |
+| Turn Repeater rows into native Elementor tabs | [Tab Rows](/tab-rows) |
 | Present Repeater or mapped Flexible Content FAQ rows as one Accordion | [Accordion Rows](/accordion-rows) |
-| Pull rows from a user, term, post, or options object | [Contexts](/contexts) |
+| Search for a post, user or term by name, or choose Options | [Specific Record](/contexts#choose-a-specific-record) |
 | Add public row search, sorting, ranges, or layout filtering | [Row Search and Sorting](/row-search-sorting) |
 | Inspect the resolved widget pipeline inside Elementor | [Context Inspector](/context-inspector) |
 

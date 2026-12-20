@@ -116,6 +116,16 @@ Do not solve a stale asset problem by adding CSS against obsolete markup.
 - Use **Repeater Lightbox Visibility** to hide or reveal specific elements by context.
 - If carousel items appear duplicated in the lightbox, clear stale assets; current code deduplicates Elementor's cloned slides.
 
+## Tab Rows stay separate
+
+Use Pro 2.7.0 or later and a Loop Grid. Enable **Use ACF Rows** and **Content → Tab Rows → Treat rows as tabs**. In the Loop Item, keep a single native Tabs widget with one tab. Move other widgets inside its panel. Check that the title uses a Repeater Text tag and that all the rows you expect are on the current grid page.
+
+[Follow the Tab Rows example](/tab-rows).
+
+## A selected record shows no rows
+
+Open [Context Inspector](/context-inspector) and check the selected record and row count. Check that the chosen field is populated on that record. A deleted term or user, a cleared selection, or a post that is private, unpublished or password protected will need a new selection. For older setups, check **Specific Record → Enter an ID manually**.
+
 ## Accordion Rows do not behave as one list
 
 If every row starts open, opening one row does not close another, or generated IDs repeat:

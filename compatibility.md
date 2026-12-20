@@ -7,7 +7,7 @@ icon: versions
 
 ## Supported stack
 
-Dynamic ACF Repeater for Elementor 2.6 declares these minimums:
+Dynamic ACF Repeater for Elementor 2.7.0 declares these minimums:
 
 - WordPress 6.0+
 - PHP 7.4+
@@ -15,7 +15,7 @@ Dynamic ACF Repeater for Elementor 2.6 declares these minimums:
 - Elementor Pro 3.8+
 - Secure Custom Fields (SCF) or Advanced Custom Fields Pro (ACF Pro)
 
-The 2.6.0 release declares WordPress compatibility through 7.0 and was validated with Elementor 4.2.3, Elementor Pro 4.2.2, and Secure Custom Fields 6.9.5. Its real LocalWP accordion exercise also ran on WordPress 7.0.4, Elementor 4.2.2, Elementor Pro 4.2.1, and Secure Custom Fields 6.9.1. The compatible Advanced Custom Fields Pro provider path remains supported; the documented ACF Pro 6.3.12 compatibility was established in the earlier 2.2 validation. Test newer stacks on staging before a production update.
+We tested 2.7.0 with WordPress 7.2, Elementor and Elementor Pro 4.4.3, and Secure Custom Fields 6.9.12.1. Earlier tests covered ACF Pro 6.3.12. We have yet to verify the latest ACF Pro release with 2.7.0.
 
 ## Elementor widgets
 
@@ -24,6 +24,7 @@ Supported:
 - Classic Loop Grid
 - Classic Loop Carousel **Pro**
 - Loop Item templates
+- Elementor’s current nested-content Tabs in a dedicated one-tab Loop Item **Pro**
 - Elementor's current nested-content Accordion inside a Loop Item **Pro**
 - Elementor Pro display conditions **Pro**
 - Elementor Pro Form widget **Pro**

@@ -5,7 +5,7 @@ icon: checklist
 
 # Free and Pro Features
 
-This matrix describes the current 2.6 behavior. A check means the feature is implemented by the named edition—not merely that the underlying SCF/ACF field type exists.
+The table shows which capabilities each edition provides in 2.7.0.
 
 ## Row sources and widgets
 
@@ -74,6 +74,7 @@ See [Dynamic Tags and Field Types](/field-types) for the exact compatibility mat
 | Number/date minimum and maximum filters |  | ✓ |
 | Flexible Content layout filtering |  | ✓ |
 | Isolated optional row-control URL state |  | ✓ |
+| Repeater rows grouped as native Elementor Tabs in a Loop Grid |  | ✓ |
 | Repeater/Flexible Content rows grouped as one Elementor Accordion |  | ✓ |
 | Cross-row accordion keyboard navigation and aggregated FAQ schema |  | ✓ |
 | Repeater-aware Elementor display condition |  | ✓ |
@@ -90,7 +91,7 @@ The plugin does not inject a visual card, badge, or open button into each Loop I
 | Queried Object | ✓ | ✓ |
 | ACF Options | ✓ | ✓ |
 | Current User |  | ✓ |
-| Explicit ACF Object ID |  | ✓ |
+| Specific Record search and manual ACF object IDs |  | ✓ |
 
 Explicit object IDs can target posts, users, taxonomies, or options using the syntax accepted by SCF/ACF. Learn how resolution works in [Contexts](/contexts).
 
@@ -98,5 +99,5 @@ Explicit object IDs can target posts, users, taxonomies, or options using the sy
 
 - Classic Elementor Loop Grid and Loop Carousel widgets are supported.
 - Elementor Atomic Elements are not currently supported.
-- Existing top-level Repeater configurations continue to work in 2.6.
+- Existing top-level Repeater configurations continue to work in 2.7.
 - Pro features require the paid build and an active license where Freemius requires one.
