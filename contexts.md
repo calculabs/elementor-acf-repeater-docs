@@ -13,7 +13,7 @@ Find **Repeater Context** in the Loop Grid or Loop Carousel **Query** panel afte
 | Queried Object | Free and Pro | The current queried post, author, or taxonomy term |
 | ACF Options Page | Free and Pro | The SCF/ACF `options` object |
 | Current User | Pro | The logged-in user as `user_ID` |
-| Explicit ACF Object ID | Pro | A specific post, user, term, or options object |
+| Specific Record | Pro | One saved post, page, user, term or Options page, chosen by name or manual ID |
 
 ## Automatic resolution
 
@@ -26,9 +26,24 @@ Automatic is the safe default. It resolves in this order:
 
 When Automatic resolves a normal source object but the selected Repeater has no rows, the row provider preserves the plugin's historical **Options Page fallback**. Choosing a context explicitly does not silently switch to Options.
 
+## Choose a specific record
+
+For example, a product page can reuse a Repeater stored on a separate Material library page. In Pro 2.7.0 or later, open the destination Loop Grid or Loop Carousel.
+
+1. Under **Query**, enable **Use ACF Rows** and choose the Repeater.
+2. Set **Repeater Context** to **Specific Record**.
+3. Choose a **Record Type**. For the library, choose **Post, page or custom post**, type part of the page title and select the matching page. For a term, first choose the taxonomy, such as Category. For a fixed profile, choose User. The Options page needs no search.
+4. Open **Content → Troubleshooting** and enable [Context Inspector](/context-inspector). Confirm the record name and row count. Turn off the inspector, save and reopen the page.
+
+![The Elementor Query panel showing Specific Record and a selected Material library page](/images/tab-rows/picker.png)
+
+The picker uses public, published posts without a password. A cleared selection or a record that becomes unavailable produces an empty result. Select a replacement to restore the rows. The widget keeps its own source when you change the Loop Item’s preview page.
+
+Try this with the [materials tabs example](/tab-rows).
+
 ## Explicit object IDs
 
-Pro accepts the SCF/ACF-compatible forms below:
+Existing explicit IDs continue to work. To enter one yourself, choose **Specific Record → Enter an ID manually** and fill in **Explicit ACF Object ID**.
 
 | Object | Example |
 | --- | --- |
@@ -59,9 +74,6 @@ Use **ACF Options Page** when rows live in global SCF/ACF options rather than on
 
 ## Context and aggregate queries
 
-**Query Current Post Only** controls whether the Loop widget reads one resolved owner or collects rows from Elementor's source-post query.
+With **Automatic** selected, leave **Query Current Post Only** enabled to read one resolved source. Disable it to collect rows from Elementor’s source-post query. **Specific Record** always reads the selected source.
 
-- Enabled: read only from the resolved context.
-- Disabled: allow the widget source query to contribute multiple posts and their rows.
-
-If you are debugging the wrong rows, confirm both settings. A correct context can still appear broad when aggregate querying is enabled.
+Check both settings when a grid shows more rows than expected.

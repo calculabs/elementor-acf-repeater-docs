@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851121018061">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -38,12 +38,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851121018061" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -279,6 +279,11 @@
 <li>Use <strong>Repeater Lightbox Visibility</strong> to hide or reveal specific elements by context.</li>
 <li>If carousel items appear duplicated in the lightbox, clear stale assets; current code deduplicates Elementor&#x27;s cloned slides.</li>
 </ul>
+<h2 id="tab-rows-stay-separate">Tab Rows stay separate</h2>
+<p>Use Pro 2.7.0 or later and a Loop Grid. Enable <strong>Use ACF Rows</strong> and <strong>Content → Tab Rows → Treat rows as tabs</strong>. In the Loop Item, keep a single native Tabs widget with one tab. Move other widgets inside its panel. Check that the title uses a Repeater Text tag and that all the rows you expect are on the current grid page.</p>
+<p><a href="../tab-rows/">Follow the Tab Rows example</a>.</p>
+<h2 id="a-selected-record-shows-no-rows">A selected record shows no rows</h2>
+<p>Open <a href="../context-inspector/">Context Inspector</a> and check the selected record and row count. Check that the chosen field is populated on that record. A deleted term or user, a cleared selection, or a post that is private, unpublished or password protected will need a new selection. For older setups, check <strong>Specific Record → Enter an ID manually</strong>.</p>
 <h2 id="accordion-rows-do-not-behave-as-one-list">Accordion Rows do not behave as one list</h2>
 <p>If every row starts open, opening one row does not close another, or generated IDs repeat:</p>
 <ol>

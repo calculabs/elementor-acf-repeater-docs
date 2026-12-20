@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851121018061">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -24,6 +24,10 @@
     <meta property="og:url" content="https://calculabs.github.io/elementor-acf-repeater-docs/contexts/">
     <meta property="og:title" content="Repeater Contexts | Dynamic ACF Repeater for Elementor Docs">
     <meta property="og:description" content="The Repeater context identifies the SCF/ACF object that owns the selected row source. It is separate from the Loop Item template and from Elementor's visual preview source.">
+    <meta property="og:image" content="https://calculabs.github.io/elementor-acf-repeater-docs/images/tab-rows/picker.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Repeater Contexts | Dynamic ACF Repeater for Elementor Docs">
     <meta property="og:site_name" content="Dynamic ACF Repeater for Elementor">
     <meta property="og:locale" content="en_US">
 
@@ -32,18 +36,20 @@
     <meta name="twitter:url" content="https://calculabs.github.io/elementor-acf-repeater-docs/contexts/">
     <meta name="twitter:title" content="Repeater Contexts | Dynamic ACF Repeater for Elementor Docs">
     <meta name="twitter:description" content="The Repeater context identifies the SCF/ACF object that owns the selected row source. It is separate from the Loop Item template and from Elementor's visual preview source.">
+    <meta name="twitter:image" content="https://calculabs.github.io/elementor-acf-repeater-docs/images/tab-rows/picker.png">
+    <meta name="twitter:image:alt" content="Repeater Contexts | Dynamic ACF Repeater for Elementor Docs">
 
     <!-- Alternate Markdown -->
     <link rel="alternate" type="text/markdown" href="https://calculabs.github.io/elementor-acf-repeater-docs/contexts.md">
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="../resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
+    <link href="../resources/css/retype.css?v=4.6.0.851121018061" rel="stylesheet">
 
-    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/config.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../resources/js/search.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../resources/js/lunr.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -196,7 +202,7 @@
 | Queried Object | Free and Pro | The current queried post, author, or taxonomy term |
 | ACF Options Page | Free and Pro | The SCF/ACF `options` object |
 | Current User | Pro | The logged-in user as `user_ID` |
-| Explicit ACF Object ID | Pro | A specific post, user, term, or options object |">
+| Specific Record | Pro | One saved post, page, user, term or Options page, chosen by name or manual ID |">
 <div class="table-wrapper scrollbar overflow-hidden">
 <table class="comfortable">
 <thead>
@@ -233,9 +239,9 @@
 <td>The logged-in user as <code translate="no" v-pre>user_ID</code></td>
 </tr>
 <tr>
-<td>Explicit ACF Object ID</td>
+<td>Specific Record</td>
 <td>Pro</td>
-<td>A specific post, user, term, or options object</td>
+<td>One saved post, page, user, term or Options page, chosen by name or manual ID</td>
 </tr>
 </tbody>
 </table>
@@ -250,8 +256,22 @@
 <li>Another compatible queried object, when available.</li>
 </ol>
 <p>When Automatic resolves a normal source object but the selected Repeater has no rows, the row provider preserves the plugin&#x27;s historical <strong>Options Page fallback</strong>. Choosing a context explicitly does not silently switch to Options.</p>
+<h2 id="choose-a-specific-record">Choose a specific record</h2>
+<p>For example, a product page can reuse a Repeater stored on a separate Material library page. In Pro 2.7.0 or later, open the destination Loop Grid or Loop Carousel.</p>
+<ol>
+<li>Under <strong>Query</strong>, enable <strong>Use ACF Rows</strong> and choose the Repeater.</li>
+<li>Set <strong>Repeater Context</strong> to <strong>Specific Record</strong>.</li>
+<li>Choose a <strong>Record Type</strong>. For the library, choose <strong>Post, page or custom post</strong>, type part of the page title and select the matching page. For a term, first choose the taxonomy, such as Category. For a fixed profile, choose User. The Options page needs no search.</li>
+<li>Open <strong>Content → Troubleshooting</strong> and enable <a href="../context-inspector/">Context Inspector</a>. Confirm the record name and row count. Turn off the inspector, save and reopen the page.</li>
+</ol>
+<figure class="content-center">
+    <img src="../images/tab-rows/picker.png" alt="The Elementor Query panel showing Specific Record and a selected Material library page" class="max-w-full h-auto rounded-image-rounded border-image-border border-image-border-width" width="300" height="852" />
+    <figcaption class="caption">The Elementor Query panel showing Specific Record and a selected Material library page</figcaption>
+</figure>
+<p>The picker uses public, published posts without a password. A cleared selection or a record that becomes unavailable produces an empty result. Select a replacement to restore the rows. The widget keeps its own source when you change the Loop Item’s preview page.</p>
+<p>Try this with the <a href="../tab-rows/">materials tabs example</a>.</p>
 <h2 id="explicit-object-ids">Explicit object IDs</h2>
-<p>Pro accepts the SCF/ACF-compatible forms below:</p>
+<p>Existing explicit IDs continue to work. To enter one yourself, choose <strong>Specific Record → Enter an ID manually</strong> and fill in <strong>Explicit ACF Object ID</strong>.</p>
 <retype-table copy-text="| Object | Example |
 | --- | --- |
 | Post | `123` |
@@ -298,12 +318,8 @@
 <h3 id="global-site-content">Global site content</h3>
 <p>Use <strong>ACF Options Page</strong> when rows live in global SCF/ACF options rather than on a post.</p>
 <h2 id="context-and-aggregate-queries">Context and aggregate queries</h2>
-<p><strong>Query Current Post Only</strong> controls whether the Loop widget reads one resolved owner or collects rows from Elementor&#x27;s source-post query.</p>
-<ul>
-<li>Enabled: read only from the resolved context.</li>
-<li>Disabled: allow the widget source query to contribute multiple posts and their rows.</li>
-</ul>
-<p>If you are debugging the wrong rows, confirm both settings. A correct context can still appear broad when aggregate querying is enabled.</p>
+<p>With <strong>Automatic</strong> selected, leave <strong>Query Current Post Only</strong> enabled to read one resolved source. Disable it to collect rows from Elementor’s source-post query. <strong>Specific Record</strong> always reads the selected source.</p>
+<p>Check both settings when a grid shows more rows than expected.</p>
 
                 
                 <!-- Required only on API pages -->

@@ -1,6 +1,14 @@
 # Changelog
 
-This documentation tracks released plugin behavior. Versions are listed without invented release dates.
+## 2.7.0
+
+- **Pro** · [Specific Record](/contexts#choose-a-specific-record) adds search by name for posts, pages, custom post types, users and taxonomy terms. Existing manual IDs still work.
+- **Pro** · [Tab Rows](/tab-rows) turns one native Tabs widget per row into one keyboard-accessible tab list in a Loop Grid.
+- **Free and Pro** · Updated the [tested versions](/compatibility) for WordPress, Elementor, Elementor Pro and Secure Custom Fields.
+
+## 2.6.1
+
+- Updated the bundled Freemius WordPress SDK to 2.13.5 in both editions.
 
 ## 2.6.0
 

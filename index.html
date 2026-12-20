@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="turbo-root" content="/elementor-acf-repeater-docs">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.841696154808">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851121018061">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,12 +44,12 @@
 
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
-    <link href="resources/css/retype.css?v=4.6.0.841696154808" rel="stylesheet">
+    <link href="resources/css/retype.css?v=4.6.0.851121018061" rel="stylesheet">
 
-    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/config.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script data-cfasync="false" src="resources/js/search.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.841696154808" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="resources/js/search.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="resources/js/lunr.js?v=4.6.0.851121018061" data-turbo-eval="false" defer></script>
 </head>
 <body>
     <div id="retype-app" class="relative text-base antialiased text-base-text bg-base-bg font-body">
@@ -197,25 +197,14 @@
 </figure>
 <h1 id="dynamic-acf-repeater-for-elementor">Dynamic ACF Repeater for Elementor</h1>
 <p>Build Elementor Loop Grids and Loop Carousels from rows stored in Secure Custom Fields (SCF) or Advanced Custom Fields Pro (ACF Pro).</p>
-<p>The plugin turns each selected row into an Elementor loop item. You design the template; the plugin supplies the row context and dynamic data. It does not impose a card design or generate extra content inside your template.</p>
+<p>Design one Loop Item in Elementor. The plugin fills it with each row’s text, images and other fields. You control the layout and styling.</p>
 <p>Dynamic ACF Repeater for Elementor is an independent third-party plugin by WP Luna. It is not affiliated with or endorsed by Elementor.</p>
-<p><strong>Current version: 2.6.0</strong></p>
-<h2 id="what-23-through-26-add">What 2.3 through 2.6 add</h2>
-<p>Version 2.3 added opt-in row discovery controls. Version 2.4 added an editor-only Context Inspector and row-scoped Relationship/Post Object queries. Version 2.5 added row-scoped nested Repeater loops. Version 2.6 can coordinate the Elementor Accordion rendered by every Repeater or Flexible Content row as one accessible list:</p>
-<ul>
-<li>Search selected scalar row fields before pagination. <strong>Pro</strong></li>
-<li>Sort by configured text, number, or date fields with stable missing-value behavior. <strong>Pro</strong></li>
-<li>Filter number/date ranges and Flexible Content layouts. <strong>Pro</strong></li>
-<li>Keep optional URL state isolated per Loop Grid or Loop Carousel. <strong>Pro</strong></li>
-<li>Inspect the field provider, resolved object, row source, row count, and representative-row metadata inside Elementor. <strong>Free and Pro</strong></li>
-<li>Inspect stable paths, layout mappings, Relationship counts, row-query state, filters, pagination, and refresh security. <strong>Pro</strong></li>
-<li>Place a normal posts Loop Grid or Loop Carousel inside a mapped row and keep its Relationship/Post Object results scoped to that active row. <strong>Pro</strong></li>
-<li>Preserve each row&#x27;s selected post order and treat an empty row as intentionally empty. <strong>Pro</strong></li>
-<li>Place a nested Repeater Loop Grid or Loop Carousel inside a parent row and keep its child rows scoped to that parent. <strong>Pro</strong></li>
-<li>Group Accordion widgets across Repeater or mapped Flexible Content rows with unique IDs, one initial open item, cross-row keyboard navigation, and one FAQ schema block. <strong>Pro</strong></li>
-<li>Keep every new feature disabled by default and add no inspector markup to the canvas or frontend.</li>
-</ul>
-<p>See <a href="accordion-rows/">Accordion Rows</a>, <a href="row-search-sorting/">Row Search and Sorting</a>, and <a href="context-inspector/">Context Inspector</a> for the complete workflows. <a href="nested-repeaters/">Nested Repeaters</a>, <a href="flexible-content/">Flexible Content</a>, <a href="relationship-queries/">Relationship Queries</a>, and <a href="taxonomy-filters/">Taxonomy Filters</a> remain fully supported.</p>
+<h2 id="new-in-270">New in 2.7.0</h2>
+<p><strong><a href="contexts/#choose-a-specific-record">Find a record by name</a></strong> · Pro</p>
+<p>Use a single source across pages. Search for a post, page, user or taxonomy term in the Loop widget. Existing manual IDs keep working.</p>
+<p><strong><a href="tab-rows/">Turn rows into tabs</a></strong> · Pro</p>
+<p>Design one native Elementor tab, then let the Loop Grid create a title and panel for every row. Try the three-material example on desktop and mobile.</p>
+<p>For other ways to display rows, explore <a href="accordion-rows/">Accordion Rows</a>, <a href="row-search-sorting/">Row Search and Sorting</a> and <a href="nested-repeaters/">Nested Repeaters</a>. Use <a href="context-inspector/">Context Inspector</a> to check which record and rows the widget found.</p>
 <h2 id="free-and-pro-at-a-glance">Free and Pro at a glance</h2>
 <retype-table copy-text="| Capability | Free | Pro |
 | --- | :---: | :---: |
@@ -224,6 +213,8 @@
 | Current post, queried object, and Options Page contexts | ✓ | ✓ |
 | Editor-only Context Inspector summary | ✓ | ✓ |
 | Multiple repeater-powered loop widgets on one page |  | ✓ |
+| Searchable Specific Record picker and manual IDs |  | ✓ |
+| Native Tabs powered by Loop Grid rows |  | ✓ |
 | Loop Carousel support |  | ✓ |
 | Nested Repeater row sources |  | ✓ |
 | Row-scoped nested Repeater loops inside parent rows |  | ✓ |
@@ -269,6 +260,16 @@
 </tr>
 <tr>
 <td>Multiple repeater-powered loop widgets on one page</td>
+<td style="text-align: center;"> </td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Searchable Specific Record picker and manual IDs</td>
+<td style="text-align: center;"> </td>
+<td style="text-align: center;">✓</td>
+</tr>
+<tr>
+<td>Native Tabs powered by Loop Grid rows</td>
 <td style="text-align: center;"> </td>
 <td style="text-align: center;">✓</td>
 </tr>
@@ -347,7 +348,7 @@
 <li>Review <a href="installation/">Installation and Requirements</a>.</li>
 <li>Follow the <a href="getting-started/">Getting Started</a> quick start.</li>
 <li>Use the <a href="usage-guide/">Top-level Repeater Guide</a> for the complete basic workflow.</li>
-<li>Continue with the <a href="usage-guide-pro/">Pro Guide</a> for Accordion Rows, nested rows, Flexible Content, relationships, filters, lightbox, and other Pro features.</li>
+<li>Continue with the <a href="usage-guide-pro/">Pro Guide</a> for Tab Rows, Accordion Rows, nested rows, Flexible Content, relationships, filters, lightbox, and other Pro features.</li>
 </ol>
 <h2 id="compatibility-boundary">Compatibility boundary</h2>
 <p>Dynamic ACF Repeater for Elementor integrates with Elementor Pro&#x27;s existing classic <strong>Loop Grid</strong> and <strong>Loop Carousel</strong> widgets. Elementor Atomic Elements are not currently supported. See <a href="compatibility/">Compatibility</a> for tested versions and packaging details.</p>
